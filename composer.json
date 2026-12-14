@@ -8,11 +8,11 @@
     "require": {
         "php": ">=8.2",
         "spryker-shop/quote-approval-widget": "^1.7.0",
-        "spryker/quote-approval": "^1.10.0"
+        "spryker/quote-approval": "^1.11.0"
     },
     "extra": {
         "branch-alias": {
-            "dev-master": "202610.x-dev"
+            "dev-master": "202612.x-dev"
         }
     }
 }
